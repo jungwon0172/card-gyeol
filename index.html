@@ -3,587 +3,194 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>카드결 — 군더더기 없이, 카드 혜택의 결을 봅니다</title>
-<meta name="description" content="연회비, 전월 실적, 적립·할인율을 카드사 공식 정보 기준으로 정리한 신용카드 혜택 비교 사이트. 카드 23종 수록.">
-<link rel="canonical" href="https://example-cardcompare.vercel.app/">
+<title>카드결 — 20대부터 직장인까지, 신용카드 혜택을 숫자로 비교합니다</title>
+<meta name="description" content="신용카드 30종의 연회비·전월 실적·적립/할인율을 비교합니다. 20대 추천, 무실적, 최신 출시, 해외겸용 카드까지 카드사 공식 자료 기준.">
+<link rel="canonical" href="https://card-gyeol.vercel.app/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="카드결 — 군더더기 없이, 카드 혜택의 결을 봅니다">
-<meta property="og:description" content="연회비, 전월 실적, 적립·할인율을 카드사 공식 정보 기준으로 정리한 신용카드 혜택 비교 사이트. 카드 23종 수록.">
-<meta property="og:url" content="https://example-cardcompare.vercel.app/">
+<meta property="og:title" content="카드결 — 20대부터 직장인까지, 신용카드 혜택을 숫자로 비교합니다">
+<meta property="og:description" content="신용카드 30종의 연회비·전월 실적·적립/할인율을 비교합니다. 20대 추천, 무실적, 최신 출시, 해외겸용 카드까지 카드사 공식 자료 기준.">
+<meta property="og:url" content="https://card-gyeol.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="naver-site-verification" content="c379a137ab1a462f47f2fbe59cee9b81acdcd9c8" />
 <link rel="stylesheet" href="assets/css/style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "카드결", "url": "https://card-gyeol.vercel.app/", "inLanguage": "ko", "description": "20대부터 직장인까지, 신용카드 혜택을 숫자로 비교합니다", "dateModified": "2026-11-01"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "신용카드 혜택 비교 30종", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "신한카드 Deep Dream", "url": "https://card-gyeol.vercel.app/card/shinhan-deepdream/"}, {"@type": "ListItem", "position": 2, "name": "신한카드 Deep Oil", "url": "https://card-gyeol.vercel.app/card/shinhan-deepoil/"}, {"@type": "ListItem", "position": 3, "name": "삼성카드 taptap O", "url": "https://card-gyeol.vercel.app/card/samsung-taptapO/"}, {"@type": "ListItem", "position": 4, "name": "신한카드 B.Big (삑)", "url": "https://card-gyeol.vercel.app/card/shinhan-bbig/"}, {"@type": "ListItem", "position": 5, "name": "현대카드 ZERO Edition3 (할인형)", "url": "https://card-gyeol.vercel.app/card/hyundai-zero3-discount/"}, {"@type": "ListItem", "position": 6, "name": "KB국민카드 청춘대로 톡톡", "url": "https://card-gyeol.vercel.app/card/kb-cheongchun-toktok/"}, {"@type": "ListItem", "position": 7, "name": "롯데카드 LOCA LIKIT 1.2", "url": "https://card-gyeol.vercel.app/card/lotte-loca-likit12/"}, {"@type": "ListItem", "position": 8, "name": "우리카드 카드의정석 EVERY DISCOUNT", "url": "https://card-gyeol.vercel.app/card/woori-every-discount/"}, {"@type": "ListItem", "position": 9, "name": "삼성카드 iD GLOBAL", "url": "https://card-gyeol.vercel.app/card/samsung-idglobal/"}, {"@type": "ListItem", "position": 10, "name": "하나카드 트래블로그 신용카드", "url": "https://card-gyeol.vercel.app/card/hana-travlog/"}, {"@type": "ListItem", "position": 11, "name": "현대카드 Z work Edition2", "url": "https://card-gyeol.vercel.app/card/hyundai-zwork-edition2/"}, {"@type": "ListItem", "position": 12, "name": "롯데카드 LOCA LIKIT 2.0", "url": "https://card-gyeol.vercel.app/card/lotte-loca-likit20/"}, {"@type": "ListItem", "position": 13, "name": "KB국민카드 WE:SH All (위시 올)", "url": "https://card-gyeol.vercel.app/card/kb-wesh-all/"}, {"@type": "ListItem", "position": 14, "name": "삼성카드 taptap DIGITAL", "url": "https://card-gyeol.vercel.app/card/samsung-taptap-digital/"}, {"@type": "ListItem", "position": 15, "name": "신한카드 Mr.Life", "url": "https://card-gyeol.vercel.app/card/shinhan-mrlife/"}, {"@type": "ListItem", "position": 16, "name": "우리카드 카드의정석Ⅱ (D4)", "url": "https://card-gyeol.vercel.app/card/woori-cardui-jeongseok2/"}, {"@type": "ListItem", "position": 17, "name": "KB국민카드 Easy Pick (이지픽)", "url": "https://card-gyeol.vercel.app/card/kb-easypick/"}, {"@type": "ListItem", "position": 18, "name": "신한카드 처음 (ANNIVERSE)", "url": "https://card-gyeol.vercel.app/card/shinhan-cheoum/"}, {"@type": "ListItem", "position": 19, "name": "현대카드 M", "url": "https://card-gyeol.vercel.app/card/hyundai-m/"}, {"@type": "ListItem", "position": 20, "name": "BC카드 (바로카드) 바로 클리어 플러스", "url": "https://card-gyeol.vercel.app/card/bc-baro-clear-plus/"}, {"@type": "ListItem", "position": 21, "name": "삼성카드 iD SIMPLE", "url": "https://card-gyeol.vercel.app/card/samsung-id-simple/"}, {"@type": "ListItem", "position": 22, "name": "NH농협카드 올바른 FLEX", "url": "https://card-gyeol.vercel.app/card/nh-correct-flex/"}, {"@type": "ListItem", "position": 23, "name": "KB국민카드 굿데이카드", "url": "https://card-gyeol.vercel.app/card/kb-goodday/"}, {"@type": "ListItem", "position": 24, "name": "신한카드 Discount Plan", "url": "https://card-gyeol.vercel.app/card/shinhan-discount-plan/"}, {"@type": "ListItem", "position": 25, "name": "삼성카드 iD SELECT ALL", "url": "https://card-gyeol.vercel.app/card/samsung-id-select-all/"}, {"@type": "ListItem", "position": 26, "name": "삼성카드 iD SELECT ON", "url": "https://card-gyeol.vercel.app/card/samsung-id-select-on/"}, {"@type": "ListItem", "position": 27, "name": "삼성카드 iD SELECT UP", "url": "https://card-gyeol.vercel.app/card/samsung-id-select-up/"}, {"@type": "ListItem", "position": 28, "name": "현대카드 ZERO Up", "url": "https://card-gyeol.vercel.app/card/hyundai-zero-up/"}, {"@type": "ListItem", "position": 29, "name": "삼성카드 다이소 삼성카드", "url": "https://card-gyeol.vercel.app/card/samsung-daiso/"}, {"@type": "ListItem", "position": 30, "name": "IBK기업은행 hi 카드", "url": "https://card-gyeol.vercel.app/card/ibk-hi/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "전월 실적 없이 쓸 수 있는 신용카드는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "카드결이 확인한 전월 실적 없는 카드는 8종입니다. 삼성카드 iD SIMPLE(연회비 7,000원~, 전월 실적 없음(무실적), 1%); 신한카드 Deep Dream(연회비 8,000원~, 전월 실적 없음(무실적), 0.7%); 롯데카드 LOCA LIKIT 1.2(연회비 10,000원~, 전월 실적 없음(무실적), 1.2%); 우리카드 카드의정석 EVERY DISCOUNT(연회비 12,000원~, 전월 실적 없음(무실적), 0.8%); KB국민카드 WE:SH All (위시 올)(연회비 14,000원~, 전월 실적 없음(무실적), 해외 2%); 현대카드 ZERO Edition3 (할인형)(연회비 15,000원~, 전월 실적 없음(무실적), 0.8%); 롯데카드 LOCA LIKIT 2.0(연회비 20,000원~, 전월 실적 없음(무실적), 2%(해외)); 현대카드 ZERO Up(연회비 30,000원~, 전월 실적 없음(무실적), 1.6%). 카드 발급 전 카드사 공식 페이지에서 최신 조건을 확인하세요."}}, {"@type": "Question", "name": "20대·사회초년생 첫 신용카드는 무엇을 보고 고르나요?", "acceptedAnswer": {"@type": "Answer", "text": "연회비, 전월 실적 조건, 내 소비 영역(교통·카페·배달·구독 등)의 순서로 비교합니다. 카드결이 20대 추천으로 정리한 카드는 12종이며, 연회비가 낮은 순으로 IBK기업은행 hi 카드(연회비 2,000원~, 전월 실적 200,000원 이상, 교통 월 1만원); KB국민카드 굿데이카드(연회비 5,000원~, 전월 실적 300,000원 이상, 10%); BC카드 (바로카드) 바로 클리어 플러스(연회비 5,000원~, 전월 실적 150,000원 이상, 10%); 삼성카드 iD SIMPLE(연회비 7,000원~, 전월 실적 없음(무실적), 1%); 삼성카드 다이소 삼성카드(연회비 8,000원~, 전월 실적 300,000원 이상, 다이소 월 2만원) 등이 있습니다."}}, {"@type": "Question", "name": "최근 출시된 신용카드는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2025년 하반기~2026년에 출시된 카드로 신한카드 Discount Plan(2025-09 출시, 연회비 15,000원~); 삼성카드 iD SELECT UP(2026-07 출시, 연회비 18,000원~); 롯데카드 LOCA LIKIT 2.0(2026 상반기 출시, 연회비 20,000원~); 삼성카드 iD SELECT ALL(2025-08 출시, 연회비 20,000원~); 삼성카드 iD SELECT ON(2025-08 출시, 연회비 20,000원~) 등을 정리했습니다."}}, {"@type": "Question", "name": "카드결의 정보는 어떻게 확인하나요?", "acceptedAnswer": {"@type": "Answer", "text": "카드사 공식 페이지와 공개 자료를 기준으로 연회비·전월 실적·혜택을 정리하고, 각 카드 페이지에 출처와 최종 확인일을 표기합니다. 확인되지 않은 항목은 추측하지 않고 '상품설명서 확인 필요'로 남깁니다. 마지막 업데이트는 2026-11-01입니다."}}]}</script>
 </head>
 <body data-compare-path="compare.html">
-<header class="site-header">
-  <div class="wrap">
-    <a href="index.html" class="logo"><span class="chip"></span>카드결</a>
-    <nav class="top-nav">
-      <a href="index.html" style="opacity:1">홈</a>
-      <a href="compare.html">카드 비교</a>
-      <a href="about.html">소개</a>
-      <a href="contact.html">문의</a>
-    </nav>
-  </div>
-</header>
+<header class="site-header"><div class="wrap">
+  <div class="hd-left"><a href="index.html" class="logo"><span class="chip"></span>카드결</a><a class="hd-link" href="compare.html">카드 비교</a></div>
+  <nav class="top-nav"><a href="about.html">소개</a><a href="contact.html">문의</a></nav>
+</div></header>
 
-<section class="hero">
-  <div class="wrap">
-    <div class="eyebrow">Card Spec Sheet</div>
-    <h1>연회비와 적립률, <em>숫자로만</em> 비교합니다</h1>
-    <p class="lead">광고 문구 대신 연회비·전월 실적·혜택 구조를 명세서처럼 정리했습니다.</p>
-    <p class="hint">카드 오른쪽 위 "비교" 버튼으로 최대 4개까지 골라 나란히 비교할 수 있어요. 카드 이름을 클릭하면 상세 정보로 이동합니다.</p>
-    <div class="filters"><button class="filter-chip active" data-cat="all">전체</button><button class="filter-chip" data-cat="no-min">무실적</button><button class="filter-chip" data-cat="lifestyle">생활 밀착형</button><button class="filter-chip" data-cat="fuel">주유 특화</button><button class="filter-chip" data-cat="transit">대중교통</button><button class="filter-chip" data-cat="overseas">해외겸용</button><button class="filter-chip" data-cat="twenties">20대 추천</button></div>
-  </div>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Card Spec Sheet</div>
+<h1>연회비와 적립률, <em>숫자로만</em> 비교합니다</h1>
+<p class="lead">20대 첫 카드부터 직장인 생활비 카드까지, 신용카드 30종의 연회비·전월 실적·혜택을 명세서처럼 정리했습니다.</p>
+<p class="hint">카드 오른쪽 위 "비교" 버튼으로 최대 4개까지 골라 나란히 비교할 수 있어요. 카드를 누르면 상세 정보로 이동합니다.</p>
+<div class="filters"><button class="filter-chip active" data-cat="all">전체</button><button class="filter-chip" data-cat="twenties">20대 추천</button><button class="filter-chip" data-cat="new">최신 출시</button><button class="filter-chip" data-cat="no-min">무실적</button><button class="filter-chip" data-cat="lifestyle">생활 밀착형</button><button class="filter-chip" data-cat="fuel">주유 특화</button><button class="filter-chip" data-cat="transit">대중교통</button><button class="filter-chip" data-cat="overseas">해외겸용</button></div></div></section>
+<section class="wrap"><div class="card-grid"><div class="ccard-tile" data-cats="no-min" data-href="card/shinhan-deepdream/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">신한카드</div><div class="name">Deep Dream</div></div>
+<div class="top-actions"><div class="rate-badge mono">0.7%</div><button class="ccard-select" data-id="shinhan-deepdream" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">8,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">실적 조건 없이 0.7~0.8% 적립</div><div class="cats"><span class="cat-tag">무실적</span></div></div></div><div class="ccard-tile" data-cats="fuel" data-href="card/shinhan-deepoil/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">신한카드</div><div class="name">Deep Oil</div></div>
+<div class="top-actions"><div class="rate-badge mono">10%</div><button class="ccard-select" data-id="shinhan-deepoil" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">주유 금액의 10% 정률 할인</div><div class="cats"><span class="cat-tag">주유 특화</span></div></div></div><div class="ccard-tile" data-cats="lifestyle" data-href="card/samsung-taptapO/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">삼성카드</div><div class="name">taptap O</div></div>
+<div class="top-actions"><div class="rate-badge mono">월 최대 3만원</div><button class="ccard-select" data-id="samsung-taptapO" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">매달 원하는 패키지 선택형 할인</div><div class="cats"><span class="cat-tag">생활 밀착형</span></div></div></div><div class="ccard-tile" data-cats="transit,lifestyle,twenties" data-href="card/shinhan-bbig/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">신한카드</div><div class="name">B.Big (삑)</div></div>
+<div class="top-actions"><div class="rate-badge mono">교통 포함 다영역 할인</div><button class="ccard-select" data-id="shinhan-bbig" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">출퇴근길 대중교통부터 백화점까지</div><div class="cats"><span class="cat-tag">대중교통</span><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="no-min,overseas,twenties" data-href="card/hyundai-zero3-discount/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">현대카드</div><div class="name">ZERO Edition3 (할인형)</div></div>
+<div class="top-actions"><div class="rate-badge mono">0.8%</div><button class="ccard-select" data-id="hyundai-zero3-discount" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">15,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">실적·한도 없이 국내외 0.8% 청구 할인</div><div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,twenties" data-href="card/kb-cheongchun-toktok/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">KB국민카드</div><div class="name">청춘대로 톡톡</div></div>
+<div class="top-actions"><div class="rate-badge mono">최대 5.6%대 피킹률</div><button class="ccard-select" data-id="kb-cheongchun-toktok" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">스타벅스 50% + 간편결제 10% + 대중교통·통신 10%</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="no-min,overseas,twenties" data-href="card/lotte-loca-likit12/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">롯데카드</div><div class="name">LOCA LIKIT 1.2</div></div>
+<div class="top-actions"><div class="rate-badge mono">1.2%</div><button class="ccard-select" data-id="lotte-loca-likit12" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">실적·한도 없이 국내외 1.2%, 온라인 1.5% 청구할인</div><div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="no-min,overseas" data-href="card/woori-every-discount/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">우리카드</div><div class="name">카드의정석 EVERY DISCOUNT</div></div>
+<div class="top-actions"><div class="rate-badge mono">0.8%</div><button class="ccard-select" data-id="woori-every-discount" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">12,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">실적 조건 없이 국내외 0.8% + 간편결제 2% 추가</div><div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span></div></div></div><div class="ccard-tile" data-cats="overseas" data-href="card/samsung-idglobal/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">삼성카드</div><div class="name">iD GLOBAL</div></div>
+<div class="top-actions"><div class="rate-badge mono">해외 2%</div><button class="ccard-select" data-id="samsung-idglobal" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">해외수수료 면제 + 해외결제 2% 할인 + 구독 50% 할인</div><div class="cats"><span class="cat-tag">해외겸용</span></div></div></div><div class="ccard-tile" data-cats="overseas" data-href="card/hana-travlog/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">하나카드</div><div class="name">트래블로그 신용카드</div></div>
+<div class="top-actions"><div class="rate-badge mono">해외 3%</div><button class="ccard-select" data-id="hana-travlog" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">국내 1% + 해외 3% 하나머니 적립, 실적·한도 없음</div><div class="cats"><span class="cat-tag">해외겸용</span></div></div></div><div class="ccard-tile" data-cats="transit,lifestyle" data-href="card/hyundai-zwork-edition2/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">현대카드</div><div class="name">Z work Edition2</div></div>
+<div class="top-actions"><div class="rate-badge mono">10%</div><button class="ccard-select" data-id="hyundai-zwork-edition2" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">500,000원~</span></div></div>
+<div class="headline">온라인쇼핑·편의점·카페·대중교통·도서 10% 할인 + K-패스 연동</div><div class="cats"><span class="cat-tag">대중교통</span><span class="cat-tag">생활 밀착형</span></div></div></div><div class="ccard-tile" data-cats="no-min,overseas,new" data-href="card/lotte-loca-likit20/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">롯데카드</div><div class="name">LOCA LIKIT 2.0</div></div>
+<div class="top-actions"><div class="rate-badge mono">2%(해외)</div><button class="ccard-select" data-id="lotte-loca-likit20" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">실적 없이 국내 1.2%, 해외 2% 할인</div><div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span><span class="cat-tag">최신 출시</span></div></div></div><div class="ccard-tile" data-cats="no-min,overseas" data-href="card/kb-wesh-all/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">KB국민카드</div><div class="name">WE:SH All (위시 올)</div></div>
+<div class="top-actions"><div class="rate-badge mono">해외 2%</div><button class="ccard-select" data-id="kb-wesh-all" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">14,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">국내 1% + 해외 2%, 실적·한도 없이</div><div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,overseas" data-href="card/samsung-taptap-digital/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">삼성카드</div><div class="name">taptap DIGITAL</div></div>
+<div class="top-actions"><div class="rate-badge mono">스트리밍 50%</div><button class="ccard-select" data-id="samsung-taptap-digital" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">7,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">온라인간편결제 5% + 스트리밍 50% + 해외 1.5%</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">해외겸용</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,fuel" data-href="card/shinhan-mrlife/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">신한카드</div><div class="name">Mr.Life</div></div>
+<div class="top-actions"><div class="rate-badge mono">영역별 10~20%</div><button class="ccard-select" data-id="shinhan-mrlife" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">15,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">공과금·마트·주유·편의점·야간소비까지 생활 전방위 할인</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">주유 특화</span></div></div></div><div class="ccard-tile" data-cats="lifestyle" data-href="card/woori-cardui-jeongseok2/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">우리카드</div><div class="name">카드의정석Ⅱ (D4)</div></div>
+<div class="top-actions"><div class="rate-badge mono">커피 55%</div><button class="ccard-select" data-id="woori-cardui-jeongseok2" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">22,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">커피 55% + 대중교통·편의점·영화 청구할인</div><div class="cats"><span class="cat-tag">생활 밀착형</span></div></div></div><div class="ccard-tile" data-cats="lifestyle" data-href="card/kb-easypick/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">KB국민카드</div><div class="name">Easy Pick (이지픽)</div></div>
+<div class="top-actions"><div class="rate-badge mono">5%</div><button class="ccard-select" data-id="kb-easypick" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">500,000원~</span></div></div>
+<div class="headline">생활영역 5% + 선택영역(택1) 5% 포인트 적립</div><div class="cats"><span class="cat-tag">생활 밀착형</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,twenties" data-href="card/shinhan-cheoum/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">신한카드</div><div class="name">처음 (ANNIVERSE)</div></div>
+<div class="top-actions"><div class="rate-badge mono">구독 20%</div><button class="ccard-select" data-id="shinhan-cheoum" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">15,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">음식·생활·패션 5% + 통신·구독·멤버십 최대 20% 적립</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,overseas" data-href="card/hyundai-m/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">현대카드</div><div class="name">M</div></div>
+<div class="top-actions"><div class="rate-badge mono">1.5%</div><button class="ccard-select" data-id="hyundai-m" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">30,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">500,000원~</span></div></div>
+<div class="headline">국내외 1.5% + 온라인몰·외식·해외 5% M포인트 적립</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">해외겸용</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,twenties" data-href="card/bc-baro-clear-plus/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">BC카드 (바로카드)</div><div class="name">바로 클리어 플러스</div></div>
+<div class="top-actions"><div class="rate-badge mono">10%</div><button class="ccard-select" data-id="bc-baro-clear-plus" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">5,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">150,000원~</span></div></div>
+<div class="headline">낮은 연회비·낮은 실적으로 점심·배달·쇼핑·구독 할인</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="no-min,overseas,twenties" data-href="card/samsung-id-simple/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">삼성카드</div><div class="name">iD SIMPLE</div></div>
+<div class="top-actions"><div class="rate-badge mono">1%</div><button class="ccard-select" data-id="samsung-id-simple" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">7,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">무실적 국내외 0.7~1% + 쿠팡·네이버·컬리 멤버십 50%</div><div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,twenties" data-href="card/nh-correct-flex/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">NH농협카드</div><div class="name">올바른 FLEX</div></div>
+<div class="top-actions"><div class="rate-badge mono">스타벅스 50%</div><button class="ccard-select" data-id="nh-correct-flex" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">스타벅스 50% + 스트리밍·배달앱 + 온라인쇼핑·편의점</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,fuel,twenties" data-href="card/kb-goodday/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">KB국민카드</div><div class="name">굿데이카드</div></div>
+<div class="top-actions"><div class="rate-badge mono">10%</div><button class="ccard-select" data-id="kb-goodday" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">5,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">낮은 연회비로 주유·통신·교통·외식까지 10% 할인</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">주유 특화</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,new" data-href="card/shinhan-discount-plan/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">신한카드</div><div class="name">Discount Plan</div></div>
+<div class="top-actions"><div class="rate-badge mono">최대 20%</div><button class="ccard-select" data-id="shinhan-discount-plan" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">15,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">400,000원~</span></div></div>
+<div class="headline">시간대·매일·매월·매년 소비 일정에 맞춘 최대 20% 할인</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">최신 출시</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,overseas,new" data-href="card/samsung-id-select-all/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">삼성카드</div><div class="name">iD SELECT ALL</div></div>
+<div class="top-actions"><div class="rate-badge mono">해외 2%</div><button class="ccard-select" data-id="samsung-id-select-all" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">400,000원~</span></div></div>
+<div class="headline">고정비·생활비 혜택을 직접 골라 쓰고 해외 2%는 무실적</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">해외겸용</span><span class="cat-tag">최신 출시</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,overseas,twenties,new" data-href="card/samsung-id-select-on/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">삼성카드</div><div class="name">iD SELECT ON</div></div>
+<div class="top-actions"><div class="rate-badge mono">주말 10%</div><button class="ccard-select" data-id="samsung-id-select-on" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">외식·온라인쇼핑은 주중 5%, 금·토·일 10%</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">해외겸용</span><span class="cat-tag">20대 추천</span><span class="cat-tag">최신 출시</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,new" data-href="card/samsung-id-select-up/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">삼성카드</div><div class="name">iD SELECT UP</div></div>
+<div class="top-actions"><div class="rate-badge mono">의료 20%</div><button class="ccard-select" data-id="samsung-id-select-up" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">18,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">500,000원~</span></div></div>
+<div class="headline">의료 20% 또는 생활(보험·주유·통신) 10% 중 택1</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">최신 출시</span></div></div></div><div class="ccard-tile" data-cats="no-min" data-href="card/hyundai-zero-up/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">현대카드</div><div class="name">ZERO Up</div></div>
+<div class="top-actions"><div class="rate-badge mono">1.6%</div><button class="ccard-select" data-id="hyundai-zero-up" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">30,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div></div>
+<div class="headline">모든 가맹점 0.8% + 5개 영역 10만원 이상 결제 1.6% 무제한 할인</div><div class="cats"><span class="cat-tag">무실적</span></div></div></div><div class="ccard-tile" data-cats="lifestyle,twenties" data-href="card/samsung-daiso/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">삼성카드</div><div class="name">다이소 삼성카드</div></div>
+<div class="top-actions"><div class="rate-badge mono">다이소 월 2만원</div><button class="ccard-select" data-id="samsung-daiso" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">8,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div></div>
+<div class="headline">다이소 월 최대 2만원 + 배달앱·커피 건당 2,000원 할인</div><div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div></div></div><div class="ccard-tile" data-cats="transit,twenties" data-href="card/ibk-hi/index.html"><div class="ccard">
+<div class="top-row"><div><div class="issuer">IBK기업은행</div><div class="name">hi 카드</div></div>
+<div class="top-actions"><div class="rate-badge mono">교통 월 1만원</div><button class="ccard-select" data-id="ibk-hi" type="button" title="비교함에 담기/빼기"><span class="box"></span><span class="txt">비교</span></button></div></div>
+<div class="stripe"></div>
+<div class="spec-row"><div><span class="spec-label">연회비</span><span class="spec-val">2,000원~</span></div><div><span class="spec-label">전월 실적</span><span class="spec-val">200,000원~</span></div></div>
+<div class="headline">연회비 2천원으로 대중교통·주유·외식·통신 할인</div><div class="cats"><span class="cat-tag">대중교통</span><span class="cat-tag">20대 추천</span></div></div></div></div><div class="ad-slot"><div class="ad-label">Sponsored</div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2557338953436433" data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
 </section>
-<section class="wrap">
-  <div class="card-grid">
-    <div class="ccard-tile" data-cats="no-min" data-href="card/shinhan-deepdream/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">신한카드</div>
-        <div class="name">Deep Dream</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">0.7%</div>
-        <button class="ccard-select" data-id="shinhan-deepdream" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div>
-    </div>
-    <div class="headline">실적 조건 없이 0.7~0.8% 적립</div>
-    <div class="cats"><span class="cat-tag">무실적</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="fuel" data-href="card/shinhan-deepoil/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">신한카드</div>
-        <div class="name">Deep Oil</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">10%</div>
-        <button class="ccard-select" data-id="shinhan-deepoil" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">주유 금액의 10% 정률 할인</div>
-    <div class="cats"><span class="cat-tag">주유 특화</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle" data-href="card/samsung-taptapO/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">삼성카드</div>
-        <div class="name">taptap O</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">월 최대 3만원</div>
-        <button class="ccard-select" data-id="samsung-taptapO" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">매달 원하는 패키지 선택형 할인</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="transit,lifestyle,twenties" data-href="card/shinhan-bbig/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">신한카드</div>
-        <div class="name">B.Big (삑)</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">교통 포함 다영역 할인</div>
-        <button class="ccard-select" data-id="shinhan-bbig" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">15,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">출퇴근길 대중교통부터 백화점까지</div>
-    <div class="cats"><span class="cat-tag">대중교통</span><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="no-min,overseas,twenties" data-href="card/hyundai-zero3-discount/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">현대카드</div>
-        <div class="name">ZERO Edition3 (할인형)</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">0.8%</div>
-        <button class="ccard-select" data-id="hyundai-zero3-discount" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">15,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div>
-    </div>
-    <div class="headline">실적·한도 없이 국내외 0.8% 청구 할인</div>
-    <div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span><span class="cat-tag">20대 추천</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle,twenties" data-href="card/kb-cheongchun-toktok/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">KB국민카드</div>
-        <div class="name">청춘대로 톡톡</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">최대 5.6%대 피킹률</div>
-        <button class="ccard-select" data-id="kb-cheongchun-toktok" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">12,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">스타벅스 50% + 간편결제 10% + 대중교통·통신 10%</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="no-min,overseas,twenties" data-href="card/lotte-loca-likit12/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">롯데카드</div>
-        <div class="name">LOCA LIKIT 1.2</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">1.2%</div>
-        <button class="ccard-select" data-id="lotte-loca-likit12" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div>
-    </div>
-    <div class="headline">실적·한도 없이 국내외 1.2%, 온라인 1.5% 청구할인</div>
-    <div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span><span class="cat-tag">20대 추천</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="no-min,overseas" data-href="card/woori-every-discount/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">우리카드</div>
-        <div class="name">카드의정석 EVERY DISCOUNT</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">0.8%</div>
-        <button class="ccard-select" data-id="woori-every-discount" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">12,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div>
-    </div>
-    <div class="headline">실적 조건 없이 국내외 0.8% + 간편결제 2% 추가</div>
-    <div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="overseas" data-href="card/samsung-idglobal/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">삼성카드</div>
-        <div class="name">iD GLOBAL</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">해외 2%</div>
-        <button class="ccard-select" data-id="samsung-idglobal" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div>
-    </div>
-    <div class="headline">해외수수료 면제 + 해외결제 2% 할인 + 구독 50% 할인</div>
-    <div class="cats"><span class="cat-tag">해외겸용</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="overseas" data-href="card/hana-travlog/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">하나카드</div>
-        <div class="name">트래블로그 신용카드</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">해외 3%</div>
-        <button class="ccard-select" data-id="hana-travlog" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div>
-    </div>
-    <div class="headline">국내 1% + 해외 3% 하나머니 적립, 실적·한도 없음</div>
-    <div class="cats"><span class="cat-tag">해외겸용</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="transit,lifestyle" data-href="card/hyundai-zwork-edition2/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">현대카드</div>
-        <div class="name">Z work Edition2</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">10%</div>
-        <button class="ccard-select" data-id="hyundai-zwork-edition2" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">500,000원~</span></div>
-    </div>
-    <div class="headline">온라인쇼핑·편의점·카페·대중교통·도서 10% 할인 + K-패스 연동</div>
-    <div class="cats"><span class="cat-tag">대중교통</span><span class="cat-tag">생활 밀착형</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="no-min,overseas" data-href="card/lotte-loca-likit20/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">롯데카드</div>
-        <div class="name">LOCA LIKIT 2.0</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">2%(해외)</div>
-        <button class="ccard-select" data-id="lotte-loca-likit20" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div>
-    </div>
-    <div class="headline">실적 없이 국내 1.2%, 해외 2% 할인</div>
-    <div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="no-min,overseas" data-href="card/kb-wesh-all/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">KB국민카드</div>
-        <div class="name">WE:SH All (위시 올)</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">해외 2%</div>
-        <button class="ccard-select" data-id="kb-wesh-all" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div>
-    </div>
-    <div class="headline">국내 1% + 해외 2%, 실적·한도 없이</div>
-    <div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle,overseas" data-href="card/samsung-taptap-digital/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">삼성카드</div>
-        <div class="name">taptap DIGITAL</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">스트리밍 50%</div>
-        <button class="ccard-select" data-id="samsung-taptap-digital" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">7,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">온라인간편결제 5% + 스트리밍 50% + 해외 1.5%</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">해외겸용</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle,fuel" data-href="card/shinhan-mrlife/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">신한카드</div>
-        <div class="name">Mr.Life</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">영역별 10~20%</div>
-        <button class="ccard-select" data-id="shinhan-mrlife" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">15,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">공과금·마트·주유·편의점·야간소비까지 생활 전방위 할인</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">주유 특화</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle" data-href="card/woori-cardui-jeongseok2/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">우리카드</div>
-        <div class="name">카드의정석Ⅱ (D4)</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">커피 55%</div>
-        <button class="ccard-select" data-id="woori-cardui-jeongseok2" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">22,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">커피 55% + 대중교통·편의점·영화 청구할인</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle" data-href="card/kb-easypick/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">KB국민카드</div>
-        <div class="name">Easy Pick (이지픽)</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">5%</div>
-        <button class="ccard-select" data-id="kb-easypick" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">20,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">500,000원~</span></div>
-    </div>
-    <div class="headline">생활영역 5% + 선택영역(택1) 5% 포인트 적립</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle,twenties" data-href="card/shinhan-cheoum/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">신한카드</div>
-        <div class="name">처음 (ANNIVERSE)</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">구독 20%</div>
-        <button class="ccard-select" data-id="shinhan-cheoum" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">15,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">음식·생활·패션 5% + 통신·구독·멤버십 최대 20% 적립</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle,overseas" data-href="card/hyundai-m/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">현대카드</div>
-        <div class="name">M</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">1.5%</div>
-        <button class="ccard-select" data-id="hyundai-m" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">30,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">500,000원~</span></div>
-    </div>
-    <div class="headline">국내외 1.5% + 온라인몰·외식·해외 5% M포인트 적립</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">해외겸용</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle,twenties" data-href="card/bc-baro-clear-plus/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">BC카드 (바로카드)</div>
-        <div class="name">바로 클리어 플러스</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">10%</div>
-        <button class="ccard-select" data-id="bc-baro-clear-plus" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">5,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">150,000원~</span></div>
-    </div>
-    <div class="headline">낮은 연회비·낮은 실적으로 점심·배달·쇼핑·구독 할인</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="no-min,overseas,twenties" data-href="card/samsung-id-simple/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">삼성카드</div>
-        <div class="name">iD SIMPLE</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">1%</div>
-        <button class="ccard-select" data-id="samsung-id-simple" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">7,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">무실적</span></div>
-    </div>
-    <div class="headline">무실적 국내외 0.7~1% + 쿠팡·네이버·컬리 멤버십 50%</div>
-    <div class="cats"><span class="cat-tag">무실적</span><span class="cat-tag">해외겸용</span><span class="cat-tag">20대 추천</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle,twenties" data-href="card/nh-correct-flex/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">NH농협카드</div>
-        <div class="name">올바른 FLEX</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">스타벅스 50%</div>
-        <button class="ccard-select" data-id="nh-correct-flex" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">10,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">스타벅스 50% + 스트리밍·배달앱 + 온라인쇼핑·편의점</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">20대 추천</span></div>
-  </div>
-</div><div class="ccard-tile" data-cats="lifestyle,fuel,twenties" data-href="card/kb-goodday/index.html">
-  <div class="ccard">
-    <div class="top-row">
-      <div>
-        <div class="issuer">KB국민카드</div>
-        <div class="name">굿데이카드</div>
-      </div>
-      <div class="top-actions">
-        <div class="rate-badge mono">10%</div>
-        <button class="ccard-select" data-id="kb-goodday" type="button" title="비교함에 담기/빼기">
-          <span class="box"></span><span class="txt">비교</span>
-        </button>
-      </div>
-    </div>
-    <div class="stripe"></div>
-    <div class="spec-row">
-      <div><span class="spec-label">연회비</span><span class="spec-val">5,000원~</span></div>
-      <div><span class="spec-label">전월 실적</span><span class="spec-val">300,000원~</span></div>
-    </div>
-    <div class="headline">낮은 연회비로 주유·통신·교통·외식까지 10% 할인</div>
-    <div class="cats"><span class="cat-tag">생활 밀착형</span><span class="cat-tag">주유 특화</span><span class="cat-tag">20대 추천</span></div>
-  </div>
-</div>
-  </div>
-  <div class="ad-slot">
-  <div class="ad-label">Sponsored</div>
-  <ins class="adsbygoogle"
-       style="display:block"
-       data-ad-client="ca-pub-2557338953436433"
-       data-ad-slot="1234567890"
-       data-ad-format="auto"
-       data-full-width-responsive="true"></ins>
-  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-
-</section>
-<div class="compare-bar" id="compare-bar">
-  <span id="compare-count">0개 선택</span>
-  <button class="clear" id="compare-clear" type="button">초기화</button>
-  <button id="compare-go" type="button" disabled>비교하기</button>
-</div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <div class="logo" style="margin-bottom:8px;">카드결</div>
-      <nav>
-        <a href="about.html">소개</a>
-        <a href="privacy.html">개인정보처리방침</a>
-        <a href="terms.html">이용약관</a>
-        <a href="contact.html">문의</a>
-      </nav>
-      <p class="disclaimer">카드결은 신용카드 상품을 광고·중개·판매하지 않으며, 카드사 공식 자료를 바탕으로 정리한 정보를 제공하는 정보성 사이트입니다. 카드별 실제 연회비·혜택·전월 실적 조건은 카드사 정책에 따라 수시로 바뀔 수 있으니, 발급 전 반드시 각 카드사 공식 홈페이지에서 최신 조건을 다시 확인하세요. 페이지 내 "신청" 버튼은 카드사 공식 페이지로 이동할 뿐이며, 카드결은 신청·심사 과정에 관여하지 않습니다.</p>
-    </div>
-  </div>
-</footer>
-<div id="cookie-banner" class="hidden">
-  <p>이 사이트는 서비스 개선과 맞춤 광고 제공을 위해 쿠키를 사용합니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 확인해 주세요.</p>
-  <button id="cookie-accept">동의합니다</button>
-</div>
-
+<section class="wrap section"><h2>카테고리별 카드 비교</h2><ul class="cat-links"><li><a href="category/twenties/index.html">20대 추천 카드 비교<small>대학생·사회초년생에게 특히 인기 있는 카드 · 12종</small></a></li><li><a href="category/new/index.html">최신 출시 카드 비교<small>2025년 하반기~2026년에 출시된 신상 카드 · 5종</small></a></li><li><a href="category/no-min/index.html">무실적 카드 비교<small>전월 실적 조건 없이 바로 혜택을 받는 카드 · 8종</small></a></li><li><a href="category/lifestyle/index.html">생활 밀착형 카드 비교<small>커피·쇼핑·통신 등 일상 소비 특화 카드 · 18종</small></a></li><li><a href="category/fuel/index.html">주유 특화 카드 비교<small>주유·차량 유지비 절약 카드 · 3종</small></a></li><li><a href="category/transit/index.html">대중교통 카드 비교<small>출퇴근·이동이 잦은 사람을 위한 카드 · 3종</small></a></li><li><a href="category/overseas/index.html">해외겸용 카드 비교<small>해외 결제·여행 지출용 카드 · 12종</small></a></li></ul></section>
+<section class="wrap section" style="border-bottom:none;"><h2>자주 묻는 질문</h2><div class="faq"><h3>전월 실적 없이 쓸 수 있는 신용카드는 무엇인가요?</h3><p>카드결이 확인한 전월 실적 없는 카드는 8종입니다. 삼성카드 iD SIMPLE(연회비 7,000원~, 전월 실적 없음(무실적), 1%); 신한카드 Deep Dream(연회비 8,000원~, 전월 실적 없음(무실적), 0.7%); 롯데카드 LOCA LIKIT 1.2(연회비 10,000원~, 전월 실적 없음(무실적), 1.2%); 우리카드 카드의정석 EVERY DISCOUNT(연회비 12,000원~, 전월 실적 없음(무실적), 0.8%); KB국민카드 WE:SH All (위시 올)(연회비 14,000원~, 전월 실적 없음(무실적), 해외 2%); 현대카드 ZERO Edition3 (할인형)(연회비 15,000원~, 전월 실적 없음(무실적), 0.8%); 롯데카드 LOCA LIKIT 2.0(연회비 20,000원~, 전월 실적 없음(무실적), 2%(해외)); 현대카드 ZERO Up(연회비 30,000원~, 전월 실적 없음(무실적), 1.6%). 카드 발급 전 카드사 공식 페이지에서 최신 조건을 확인하세요.</p><h3>20대·사회초년생 첫 신용카드는 무엇을 보고 고르나요?</h3><p>연회비, 전월 실적 조건, 내 소비 영역(교통·카페·배달·구독 등)의 순서로 비교합니다. 카드결이 20대 추천으로 정리한 카드는 12종이며, 연회비가 낮은 순으로 IBK기업은행 hi 카드(연회비 2,000원~, 전월 실적 200,000원 이상, 교통 월 1만원); KB국민카드 굿데이카드(연회비 5,000원~, 전월 실적 300,000원 이상, 10%); BC카드 (바로카드) 바로 클리어 플러스(연회비 5,000원~, 전월 실적 150,000원 이상, 10%); 삼성카드 iD SIMPLE(연회비 7,000원~, 전월 실적 없음(무실적), 1%); 삼성카드 다이소 삼성카드(연회비 8,000원~, 전월 실적 300,000원 이상, 다이소 월 2만원) 등이 있습니다.</p><h3>최근 출시된 신용카드는 무엇인가요?</h3><p>2025년 하반기~2026년에 출시된 카드로 신한카드 Discount Plan(2025-09 출시, 연회비 15,000원~); 삼성카드 iD SELECT UP(2026-07 출시, 연회비 18,000원~); 롯데카드 LOCA LIKIT 2.0(2026 상반기 출시, 연회비 20,000원~); 삼성카드 iD SELECT ALL(2025-08 출시, 연회비 20,000원~); 삼성카드 iD SELECT ON(2025-08 출시, 연회비 20,000원~) 등을 정리했습니다.</p><h3>카드결의 정보는 어떻게 확인하나요?</h3><p>카드사 공식 페이지와 공개 자료를 기준으로 연회비·전월 실적·혜택을 정리하고, 각 카드 페이지에 출처와 최종 확인일을 표기합니다. 확인되지 않은 항목은 추측하지 않고 &#x27;상품설명서 확인 필요&#x27;로 남깁니다. 마지막 업데이트는 2026-11-01입니다.</p></div><div class="updated">최종 업데이트 2026-11-01</div></section>
+<div class="compare-bar" id="compare-bar"><span id="compare-count">0개 선택</span><button class="clear" id="compare-clear" type="button">초기화</button><button id="compare-go" type="button" disabled>비교하기</button></div>
+<footer class="site-footer"><div class="wrap"><div>
+  <div class="logo" style="margin-bottom:8px;">카드결</div>
+  <nav><a href="about.html">소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="contact.html">문의</a></nav>
+  <p class="disclaimer">카드결은 신용카드 상품을 광고·중개·판매하지 않는 정보성 사이트입니다. 연회비·혜택·전월 실적은 카드사 정책에 따라 수시로 바뀌므로 발급 전 반드시 카드사 공식 페이지에서 최신 조건을 확인하세요. "신청" 버튼은 카드사 사이트로 이동할 뿐, 카드결은 신청·심사에 관여하지 않습니다. 최종 업데이트: 2026-11-01</p>
+</div></div></footer>
+<div id="cookie-banner" class="hidden"><p>이 사이트는 서비스 개선과 맞춤 광고 제공을 위해 쿠키를 사용합니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 확인해 주세요.</p><button id="cookie-accept">동의합니다</button></div>
 <script src="assets/js/main.js"></script>
-
 </body>
 </html>

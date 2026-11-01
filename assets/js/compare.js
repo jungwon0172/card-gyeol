@@ -44,7 +44,7 @@
     { label: '추천 대상', render: function(c){ return c.good_for; } },
     { label: '유의사항', render: function(c){ return c.caution; } },
     { label: '실적 제외 항목(요약)', render: function(c){ return c.exclude_note || '확인 필요'; } },
-    { label: '신청', render: function(c){ return c.apply_url ? '<a class="apply-link-cell" href="' + c.apply_url + '" target="_blank" rel="nofollow noopener">카드사 페이지로 이동 →</a>' : '-'; }, html:true }
+    { label: '신청', render: function(c){ return c.apply_href ? '<a class="apply-link-cell" href="' + c.apply_href + '" target="_blank" rel="nofollow noopener">' + c.apply_label + ' →</a>' : '-'; }, html:true }
   ];
 
   var thead = '<tr><th>구분</th>' + cards.map(function(c){

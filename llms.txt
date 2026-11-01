@@ -1,0 +1,51 @@
+# 카드결
+
+> 20대부터 직장인까지, 신용카드 혜택을 숫자로 비교합니다. 신용카드 30종의 연회비·전월 실적·혜택을 카드사 공식 자료 기준으로 정리한 한국어 비교 사이트. 최종 업데이트 2026-11-01.
+
+인용 시 각 카드 페이지의 '최종 확인일'과 출처를 함께 표기해 주세요. 카드결은 카드 발급을 중개·판매하지 않습니다.
+
+## 카테고리
+- [20대 추천 카드 비교](https://card-gyeol.vercel.app/category/twenties/): 대학생·사회초년생에게 특히 인기 있는 카드 (12종)
+- [최신 출시 카드 비교](https://card-gyeol.vercel.app/category/new/): 2025년 하반기~2026년에 출시된 신상 카드 (5종)
+- [무실적 카드 비교](https://card-gyeol.vercel.app/category/no-min/): 전월 실적 조건 없이 바로 혜택을 받는 카드 (8종)
+- [생활 밀착형 카드 비교](https://card-gyeol.vercel.app/category/lifestyle/): 커피·쇼핑·통신 등 일상 소비 특화 카드 (18종)
+- [주유 특화 카드 비교](https://card-gyeol.vercel.app/category/fuel/): 주유·차량 유지비 절약 카드 (3종)
+- [대중교통 카드 비교](https://card-gyeol.vercel.app/category/transit/): 출퇴근·이동이 잦은 사람을 위한 카드 (3종)
+- [해외겸용 카드 비교](https://card-gyeol.vercel.app/category/overseas/): 해외 결제·여행 지출용 카드 (12종)
+
+## 카드 상세
+- [신한카드 Deep Dream](https://card-gyeol.vercel.app/card/shinhan-deepdream/): 연회비 8,000원~, 전월 실적 없음(무실적), 실적 조건 없이 0.7~0.8% 적립
+- [신한카드 Deep Oil](https://card-gyeol.vercel.app/card/shinhan-deepoil/): 연회비 10,000원~, 전월 실적 300,000원 이상, 주유 금액의 10% 정률 할인
+- [삼성카드 taptap O](https://card-gyeol.vercel.app/card/samsung-taptapO/): 연회비 10,000원~, 전월 실적 300,000원 이상, 매달 원하는 패키지 선택형 할인
+- [신한카드 B.Big (삑)](https://card-gyeol.vercel.app/card/shinhan-bbig/): 연회비 10,000원~, 전월 실적 300,000원 이상, 출퇴근길 대중교통부터 백화점까지
+- [현대카드 ZERO Edition3 (할인형)](https://card-gyeol.vercel.app/card/hyundai-zero3-discount/): 연회비 15,000원~, 전월 실적 없음(무실적), 실적·한도 없이 국내외 0.8% 청구 할인
+- [KB국민카드 청춘대로 톡톡](https://card-gyeol.vercel.app/card/kb-cheongchun-toktok/): 연회비 10,000원~, 전월 실적 300,000원 이상, 스타벅스 50% + 간편결제 10% + 대중교통·통신 10%
+- [롯데카드 LOCA LIKIT 1.2](https://card-gyeol.vercel.app/card/lotte-loca-likit12/): 연회비 10,000원~, 전월 실적 없음(무실적), 실적·한도 없이 국내외 1.2%, 온라인 1.5% 청구할인
+- [우리카드 카드의정석 EVERY DISCOUNT](https://card-gyeol.vercel.app/card/woori-every-discount/): 연회비 12,000원~, 전월 실적 없음(무실적), 실적 조건 없이 국내외 0.8% + 간편결제 2% 추가
+- [삼성카드 iD GLOBAL](https://card-gyeol.vercel.app/card/samsung-idglobal/): 연회비 20,000원~, 전월 실적 없음(무실적), 해외수수료 면제 + 해외결제 2% 할인 + 구독 50% 할인
+- [하나카드 트래블로그 신용카드](https://card-gyeol.vercel.app/card/hana-travlog/): 연회비 20,000원~, 전월 실적 없음(무실적), 국내 1% + 해외 3% 하나머니 적립, 실적·한도 없음
+- [현대카드 Z work Edition2](https://card-gyeol.vercel.app/card/hyundai-zwork-edition2/): 연회비 20,000원~, 전월 실적 500,000원 이상, 온라인쇼핑·편의점·카페·대중교통·도서 10% 할인 + K-패스 연동
+- [롯데카드 LOCA LIKIT 2.0](https://card-gyeol.vercel.app/card/lotte-loca-likit20/): 연회비 20,000원~, 전월 실적 없음(무실적), 실적 없이 국내 1.2%, 해외 2% 할인
+- [KB국민카드 WE:SH All (위시 올)](https://card-gyeol.vercel.app/card/kb-wesh-all/): 연회비 14,000원~, 전월 실적 없음(무실적), 국내 1% + 해외 2%, 실적·한도 없이
+- [삼성카드 taptap DIGITAL](https://card-gyeol.vercel.app/card/samsung-taptap-digital/): 연회비 7,000원~, 전월 실적 300,000원 이상, 온라인간편결제 5% + 스트리밍 50% + 해외 1.5%
+- [신한카드 Mr.Life](https://card-gyeol.vercel.app/card/shinhan-mrlife/): 연회비 15,000원~, 전월 실적 300,000원 이상, 공과금·마트·주유·편의점·야간소비까지 생활 전방위 할인
+- [우리카드 카드의정석Ⅱ (D4)](https://card-gyeol.vercel.app/card/woori-cardui-jeongseok2/): 연회비 22,000원~, 전월 실적 300,000원 이상, 커피 55% + 대중교통·편의점·영화 청구할인
+- [KB국민카드 Easy Pick (이지픽)](https://card-gyeol.vercel.app/card/kb-easypick/): 연회비 20,000원~, 전월 실적 500,000원 이상, 생활영역 5% + 선택영역(택1) 5% 포인트 적립
+- [신한카드 처음 (ANNIVERSE)](https://card-gyeol.vercel.app/card/shinhan-cheoum/): 연회비 15,000원~, 전월 실적 300,000원 이상, 음식·생활·패션 5% + 통신·구독·멤버십 최대 20% 적립
+- [현대카드 M](https://card-gyeol.vercel.app/card/hyundai-m/): 연회비 30,000원~, 전월 실적 500,000원 이상, 국내외 1.5% + 온라인몰·외식·해외 5% M포인트 적립
+- [BC카드 (바로카드) 바로 클리어 플러스](https://card-gyeol.vercel.app/card/bc-baro-clear-plus/): 연회비 5,000원~, 전월 실적 150,000원 이상, 낮은 연회비·낮은 실적으로 점심·배달·쇼핑·구독 할인
+- [삼성카드 iD SIMPLE](https://card-gyeol.vercel.app/card/samsung-id-simple/): 연회비 7,000원~, 전월 실적 없음(무실적), 무실적 국내외 0.7~1% + 쿠팡·네이버·컬리 멤버십 50%
+- [NH농협카드 올바른 FLEX](https://card-gyeol.vercel.app/card/nh-correct-flex/): 연회비 10,000원~, 전월 실적 300,000원 이상, 스타벅스 50% + 스트리밍·배달앱 + 온라인쇼핑·편의점
+- [KB국민카드 굿데이카드](https://card-gyeol.vercel.app/card/kb-goodday/): 연회비 5,000원~, 전월 실적 300,000원 이상, 낮은 연회비로 주유·통신·교통·외식까지 10% 할인
+- [신한카드 Discount Plan](https://card-gyeol.vercel.app/card/shinhan-discount-plan/): 연회비 15,000원~, 전월 실적 400,000원 이상, 시간대·매일·매월·매년 소비 일정에 맞춘 최대 20% 할인
+- [삼성카드 iD SELECT ALL](https://card-gyeol.vercel.app/card/samsung-id-select-all/): 연회비 20,000원~, 전월 실적 400,000원 이상, 고정비·생활비 혜택을 직접 골라 쓰고 해외 2%는 무실적
+- [삼성카드 iD SELECT ON](https://card-gyeol.vercel.app/card/samsung-id-select-on/): 연회비 20,000원~, 전월 실적 300,000원 이상, 외식·온라인쇼핑은 주중 5%, 금·토·일 10%
+- [삼성카드 iD SELECT UP](https://card-gyeol.vercel.app/card/samsung-id-select-up/): 연회비 18,000원~, 전월 실적 500,000원 이상, 의료 20% 또는 생활(보험·주유·통신) 10% 중 택1
+- [현대카드 ZERO Up](https://card-gyeol.vercel.app/card/hyundai-zero-up/): 연회비 30,000원~, 전월 실적 없음(무실적), 모든 가맹점 0.8% + 5개 영역 10만원 이상 결제 1.6% 무제한 할인
+- [삼성카드 다이소 삼성카드](https://card-gyeol.vercel.app/card/samsung-daiso/): 연회비 8,000원~, 전월 실적 300,000원 이상, 다이소 월 최대 2만원 + 배달앱·커피 건당 2,000원 할인
+- [IBK기업은행 hi 카드](https://card-gyeol.vercel.app/card/ibk-hi/): 연회비 2,000원~, 전월 실적 200,000원 이상, 연회비 2천원으로 대중교통·주유·외식·통신 할인
+
+## 기타
+- [전체 카드 비교](https://card-gyeol.vercel.app/compare.html)
+- [소개·정보 확인 방법](https://card-gyeol.vercel.app/about.html)
+- [전체 데이터(마크다운)](https://card-gyeol.vercel.app/llms-full.txt)
