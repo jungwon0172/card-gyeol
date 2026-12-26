@@ -1,46 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://card-gyeol.vercel.app/</loc><lastmod>2026-11-01</lastmod><priority>1.0</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/compare.html</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/about.html</loc><lastmod>2026-11-01</lastmod><priority>0.3</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/contact.html</loc><lastmod>2026-11-01</lastmod><priority>0.3</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/privacy.html</loc><lastmod>2026-11-01</lastmod><priority>0.3</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/terms.html</loc><lastmod>2026-11-01</lastmod><priority>0.3</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/category/twenties/</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/category/new/</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/category/no-min/</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/category/lifestyle/</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/category/fuel/</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/category/transit/</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/category/overseas/</loc><lastmod>2026-11-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/shinhan-deepdream/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/shinhan-deepoil/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/samsung-taptapO/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/shinhan-bbig/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/hyundai-zero3-discount/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/kb-cheongchun-toktok/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/lotte-loca-likit12/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/woori-every-discount/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/samsung-idglobal/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/hana-travlog/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/hyundai-zwork-edition2/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/lotte-loca-likit20/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/kb-wesh-all/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/samsung-taptap-digital/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/shinhan-mrlife/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/woori-cardui-jeongseok2/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/kb-easypick/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/shinhan-cheoum/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/hyundai-m/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/bc-baro-clear-plus/</loc><lastmod>2026-08-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/samsung-id-simple/</loc><lastmod>2026-09-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/nh-correct-flex/</loc><lastmod>2026-09-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/kb-goodday/</loc><lastmod>2026-09-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/shinhan-discount-plan/</loc><lastmod>2026-11-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/samsung-id-select-all/</loc><lastmod>2026-11-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/samsung-id-select-on/</loc><lastmod>2026-11-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/samsung-id-select-up/</loc><lastmod>2026-11-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/hyundai-zero-up/</loc><lastmod>2026-11-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/samsung-daiso/</loc><lastmod>2026-11-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://card-gyeol.vercel.app/card/ibk-hi/</loc><lastmod>2026-11-01</lastmod><priority>0.7</priority></url>
+<url><loc>https://card-gyeol.vercel.app/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/about.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/bc-baro-clear-plus/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/hana-travlog/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/hyundai-m/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/hyundai-zero-up/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/hyundai-zero3-discount/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/hyundai-zwork-edition2/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/ibk-hi/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/kb-cheongchun-toktok/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/kb-easypick/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/kb-goodday/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/kb-wesh-all/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/lotte-loca-likit12/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/lotte-loca-likit20/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/nh-correct-flex/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/samsung-daiso/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/samsung-id-select-all/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/samsung-id-select-on/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/samsung-id-select-up/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/samsung-id-simple/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/samsung-idglobal/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/samsung-taptap-digital/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/samsung-taptapO/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/shinhan-bbig/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/shinhan-cheoum/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/shinhan-deepdream/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/shinhan-deepoil/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/shinhan-discount-plan/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/shinhan-mrlife/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/woori-cardui-jeongseok2/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/card/woori-every-discount/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/category/fuel/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/category/lifestyle/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/category/new/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/category/no-min/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/category/overseas/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/category/transit/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/category/twenties/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/changes.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/check-cards.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/checklist.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/compare.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/contact.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/exclusions.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/find.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/glossary.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/annual-fee.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/cancel-card.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/coffee-card.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/credit-or-check.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/first-card.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/fuel-card.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/installment.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/lost-card.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/min-spend.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/monthly-cap.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/no-min-or-perk.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/overseas-payment.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/points.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/subscription.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/transit-card.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/guide/two-cards.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/issuer/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/issuer/hyundai/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/issuer/kb/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/issuer/samsung/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/issuer/shinhan/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/method.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/overseas-cost.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/privacy.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/terms.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/vs/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/vs/id-global-vs-travlog.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/vs/loca-likit20-vs-wesh-all.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/vs/mrlife-vs-discount-plan.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/vs/select-all-vs-select-on.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/vs/toktok-vs-taptapo.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://card-gyeol.vercel.app/vs/zero3-vs-id-simple.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>

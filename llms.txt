@@ -1,51 +1,85 @@
 # 카드결
 
-> 20대부터 직장인까지, 신용카드 혜택을 숫자로 비교합니다. 신용카드 30종의 연회비·전월 실적·혜택을 카드사 공식 자료 기준으로 정리한 한국어 비교 사이트. 최종 업데이트 2026-11-01.
+> 신용카드 30종의 연회비, 전월 실적, 월 한도와 소비액별 예상 할인액을 정리한 한국어 정보 사이트입니다. 기준일 2026-12-26.
 
-인용 시 각 카드 페이지의 '최종 확인일'과 출처를 함께 표기해 주세요. 카드결은 카드 발급을 중개·판매하지 않습니다.
-
-## 카테고리
-- [20대 추천 카드 비교](https://card-gyeol.vercel.app/category/twenties/): 대학생·사회초년생에게 특히 인기 있는 카드 (12종)
-- [최신 출시 카드 비교](https://card-gyeol.vercel.app/category/new/): 2025년 하반기~2026년에 출시된 신상 카드 (5종)
-- [무실적 카드 비교](https://card-gyeol.vercel.app/category/no-min/): 전월 실적 조건 없이 바로 혜택을 받는 카드 (8종)
-- [생활 밀착형 카드 비교](https://card-gyeol.vercel.app/category/lifestyle/): 커피·쇼핑·통신 등 일상 소비 특화 카드 (18종)
-- [주유 특화 카드 비교](https://card-gyeol.vercel.app/category/fuel/): 주유·차량 유지비 절약 카드 (3종)
-- [대중교통 카드 비교](https://card-gyeol.vercel.app/category/transit/): 출퇴근·이동이 잦은 사람을 위한 카드 (3종)
-- [해외겸용 카드 비교](https://card-gyeol.vercel.app/category/overseas/): 해외 결제·여행 지출용 카드 (12종)
-
-## 카드 상세
-- [신한카드 Deep Dream](https://card-gyeol.vercel.app/card/shinhan-deepdream/): 연회비 8,000원~, 전월 실적 없음(무실적), 실적 조건 없이 0.7~0.8% 적립
-- [신한카드 Deep Oil](https://card-gyeol.vercel.app/card/shinhan-deepoil/): 연회비 10,000원~, 전월 실적 300,000원 이상, 주유 금액의 10% 정률 할인
-- [삼성카드 taptap O](https://card-gyeol.vercel.app/card/samsung-taptapO/): 연회비 10,000원~, 전월 실적 300,000원 이상, 매달 원하는 패키지 선택형 할인
-- [신한카드 B.Big (삑)](https://card-gyeol.vercel.app/card/shinhan-bbig/): 연회비 10,000원~, 전월 실적 300,000원 이상, 출퇴근길 대중교통부터 백화점까지
-- [현대카드 ZERO Edition3 (할인형)](https://card-gyeol.vercel.app/card/hyundai-zero3-discount/): 연회비 15,000원~, 전월 실적 없음(무실적), 실적·한도 없이 국내외 0.8% 청구 할인
-- [KB국민카드 청춘대로 톡톡](https://card-gyeol.vercel.app/card/kb-cheongchun-toktok/): 연회비 10,000원~, 전월 실적 300,000원 이상, 스타벅스 50% + 간편결제 10% + 대중교통·통신 10%
-- [롯데카드 LOCA LIKIT 1.2](https://card-gyeol.vercel.app/card/lotte-loca-likit12/): 연회비 10,000원~, 전월 실적 없음(무실적), 실적·한도 없이 국내외 1.2%, 온라인 1.5% 청구할인
-- [우리카드 카드의정석 EVERY DISCOUNT](https://card-gyeol.vercel.app/card/woori-every-discount/): 연회비 12,000원~, 전월 실적 없음(무실적), 실적 조건 없이 국내외 0.8% + 간편결제 2% 추가
-- [삼성카드 iD GLOBAL](https://card-gyeol.vercel.app/card/samsung-idglobal/): 연회비 20,000원~, 전월 실적 없음(무실적), 해외수수료 면제 + 해외결제 2% 할인 + 구독 50% 할인
-- [하나카드 트래블로그 신용카드](https://card-gyeol.vercel.app/card/hana-travlog/): 연회비 20,000원~, 전월 실적 없음(무실적), 국내 1% + 해외 3% 하나머니 적립, 실적·한도 없음
-- [현대카드 Z work Edition2](https://card-gyeol.vercel.app/card/hyundai-zwork-edition2/): 연회비 20,000원~, 전월 실적 500,000원 이상, 온라인쇼핑·편의점·카페·대중교통·도서 10% 할인 + K-패스 연동
-- [롯데카드 LOCA LIKIT 2.0](https://card-gyeol.vercel.app/card/lotte-loca-likit20/): 연회비 20,000원~, 전월 실적 없음(무실적), 실적 없이 국내 1.2%, 해외 2% 할인
-- [KB국민카드 WE:SH All (위시 올)](https://card-gyeol.vercel.app/card/kb-wesh-all/): 연회비 14,000원~, 전월 실적 없음(무실적), 국내 1% + 해외 2%, 실적·한도 없이
-- [삼성카드 taptap DIGITAL](https://card-gyeol.vercel.app/card/samsung-taptap-digital/): 연회비 7,000원~, 전월 실적 300,000원 이상, 온라인간편결제 5% + 스트리밍 50% + 해외 1.5%
-- [신한카드 Mr.Life](https://card-gyeol.vercel.app/card/shinhan-mrlife/): 연회비 15,000원~, 전월 실적 300,000원 이상, 공과금·마트·주유·편의점·야간소비까지 생활 전방위 할인
-- [우리카드 카드의정석Ⅱ (D4)](https://card-gyeol.vercel.app/card/woori-cardui-jeongseok2/): 연회비 22,000원~, 전월 실적 300,000원 이상, 커피 55% + 대중교통·편의점·영화 청구할인
-- [KB국민카드 Easy Pick (이지픽)](https://card-gyeol.vercel.app/card/kb-easypick/): 연회비 20,000원~, 전월 실적 500,000원 이상, 생활영역 5% + 선택영역(택1) 5% 포인트 적립
-- [신한카드 처음 (ANNIVERSE)](https://card-gyeol.vercel.app/card/shinhan-cheoum/): 연회비 15,000원~, 전월 실적 300,000원 이상, 음식·생활·패션 5% + 통신·구독·멤버십 최대 20% 적립
-- [현대카드 M](https://card-gyeol.vercel.app/card/hyundai-m/): 연회비 30,000원~, 전월 실적 500,000원 이상, 국내외 1.5% + 온라인몰·외식·해외 5% M포인트 적립
-- [BC카드 (바로카드) 바로 클리어 플러스](https://card-gyeol.vercel.app/card/bc-baro-clear-plus/): 연회비 5,000원~, 전월 실적 150,000원 이상, 낮은 연회비·낮은 실적으로 점심·배달·쇼핑·구독 할인
-- [삼성카드 iD SIMPLE](https://card-gyeol.vercel.app/card/samsung-id-simple/): 연회비 7,000원~, 전월 실적 없음(무실적), 무실적 국내외 0.7~1% + 쿠팡·네이버·컬리 멤버십 50%
-- [NH농협카드 올바른 FLEX](https://card-gyeol.vercel.app/card/nh-correct-flex/): 연회비 10,000원~, 전월 실적 300,000원 이상, 스타벅스 50% + 스트리밍·배달앱 + 온라인쇼핑·편의점
-- [KB국민카드 굿데이카드](https://card-gyeol.vercel.app/card/kb-goodday/): 연회비 5,000원~, 전월 실적 300,000원 이상, 낮은 연회비로 주유·통신·교통·외식까지 10% 할인
-- [신한카드 Discount Plan](https://card-gyeol.vercel.app/card/shinhan-discount-plan/): 연회비 15,000원~, 전월 실적 400,000원 이상, 시간대·매일·매월·매년 소비 일정에 맞춘 최대 20% 할인
-- [삼성카드 iD SELECT ALL](https://card-gyeol.vercel.app/card/samsung-id-select-all/): 연회비 20,000원~, 전월 실적 400,000원 이상, 고정비·생활비 혜택을 직접 골라 쓰고 해외 2%는 무실적
-- [삼성카드 iD SELECT ON](https://card-gyeol.vercel.app/card/samsung-id-select-on/): 연회비 20,000원~, 전월 실적 300,000원 이상, 외식·온라인쇼핑은 주중 5%, 금·토·일 10%
-- [삼성카드 iD SELECT UP](https://card-gyeol.vercel.app/card/samsung-id-select-up/): 연회비 18,000원~, 전월 실적 500,000원 이상, 의료 20% 또는 생활(보험·주유·통신) 10% 중 택1
-- [현대카드 ZERO Up](https://card-gyeol.vercel.app/card/hyundai-zero-up/): 연회비 30,000원~, 전월 실적 없음(무실적), 모든 가맹점 0.8% + 5개 영역 10만원 이상 결제 1.6% 무제한 할인
-- [삼성카드 다이소 삼성카드](https://card-gyeol.vercel.app/card/samsung-daiso/): 연회비 8,000원~, 전월 실적 300,000원 이상, 다이소 월 최대 2만원 + 배달앱·커피 건당 2,000원 할인
-- [IBK기업은행 hi 카드](https://card-gyeol.vercel.app/card/ibk-hi/): 연회비 2,000원~, 전월 실적 200,000원 이상, 연회비 2천원으로 대중교통·주유·외식·통신 할인
-
-## 기타
-- [전체 카드 비교](https://card-gyeol.vercel.app/compare.html)
-- [소개·정보 확인 방법](https://card-gyeol.vercel.app/about.html)
-- [전체 데이터(마크다운)](https://card-gyeol.vercel.app/llms-full.txt)
+## 페이지
+- [첫 신용카드, 무엇부터 정해야 할까 — 카드결](https://card-gyeol.vercel.app/guide/first-card.html): 처음 신용카드를 만들 때 발급 조건부터 한도, 결제일, 첫 달에 할 일까지 순서대로 정리했습니다.
+- [전월 실적, 무엇이 들어가고 무엇이 빠지나 — 카드결](https://card-gyeol.vercel.app/guide/min-spend.html): 전월 실적을 세는 방법과 흔히 빠지는 항목, 할인받은 금액이 실적에서 빠지는 카드를 구분하는 법입니다.
+- [연회비 본전 계산과 해지할 때 돌려받는 법 — 카드결](https://card-gyeol.vercel.app/guide/annual-fee.html): 연회비를 뽑으려면 한 달에 얼마를 써야 하는지, 중간에 해지하면 얼마를 언제 돌려받는지 알려 드립니다.
+- [무실적 카드와 특화 카드, 얼마부터 갈리나 — 카드결](https://card-gyeol.vercel.app/guide/no-min-or-perk.html): 한 달 30만원, 50만원, 100만원을 쓸 때 무실적 카드와 특화 카드의 할인액을 같은 조건으로 계산해 비교했습니다.
+- [카드 두 장, 이렇게 나눠 쓰면 됩니다 — 카드결](https://card-gyeol.vercel.app/guide/two-cards.html): 메인 카드와 서브 카드를 나누는 기준과 실제 계산 예시, 세 장부터 손해가 되기 쉬운 이유입니다.
+- [신용카드와 체크카드, 소득공제까지 생각하면 — 카드결](https://card-gyeol.vercel.app/guide/credit-or-check.html): 연말정산 소득공제의 25% 문턱과 공제율 차이를 쉬운 숫자로 풀고, 두 카드를 나눠 쓰는 순서를 정리했습니다.
+- [해외에서 카드 쓸 때 붙는 수수료 세 가지 — 카드결](https://card-gyeol.vercel.app/guide/overseas-payment.html): 브랜드 수수료, 해외이용 수수료, 원화결제 수수료를 100달러 결제 예시로 풀고 줄이는 방법을 알려 드립니다.
+- [교통비 줄이는 카드, K-패스와 어떻게 다를까 — 카드결](https://card-gyeol.vercel.app/guide/transit-card.html): 교통 할인 카드의 하루 정액과 비율 할인을 비교하고, K-패스 환급과 함께 생각할 점을 정리했습니다.
+- [주유 카드, 리터당 할인과 % 할인 비교법 — 카드결](https://card-gyeol.vercel.app/guide/fuel-card.html): 리터당 60원과 10% 할인을 같은 기준으로 바꿔 비교하고, 주유 카드에서 자주 놓치는 조건을 짚었습니다.
+- [구독료와 통신비, 자동이체 카드 고르기 — 카드결](https://card-gyeol.vercel.app/guide/subscription.html): 넷플릭스와 쇼핑 멤버십, 휴대폰 요금을 카드로 줄일 때 결제 경로와 한도에서 놓치기 쉬운 점을 정리했습니다.
+- [커피 할인 카드, 브랜드부터 맞춰 보세요 — 카드결](https://card-gyeol.vercel.app/guide/coffee-card.html): 스타벅스 50% 카드가 나에게도 이득인지 브랜드, 횟수, 한도를 기준으로 계산하는 방법입니다.
+- [무이자할부와 리볼빙, 헷갈리면 비쌉니다 — 카드결](https://card-gyeol.vercel.app/guide/installment.html): 무이자할부가 할인과 겹치지 않는 이유, 일부 무이자의 뜻, 리볼빙이 할부와 다른 점을 정리했습니다.
+- [카드를 잃어버렸을 때 10분 안에 할 일 — 카드결](https://card-gyeol.vercel.app/guide/lost-card.html): 분실 신고 순서와 카드사가 책임지는 60일 범위, 본인 책임이 되는 경우를 법령 안내에 맞춰 정리했습니다.
+- [카드 해지와 휴면, 단종 카드 정리하기 — 카드결](https://card-gyeol.vercel.app/guide/cancel-card.html): 안 쓰는 카드를 해지하기 전 확인할 것, 1년 넘게 안 쓴 카드가 정지되는 과정, 단종 카드를 남길지 정하는 기준입니다.
+- [청구할인, 포인트, 캐시백은 무엇이 다를까 — 카드결](https://card-gyeol.vercel.app/guide/points.html): 카드 혜택을 받는 방식별로 실제 가치를 비교하고, 포인트가 현금보다 작아지는 경우를 숫자로 보여 드립니다.
+- [월 한도 읽는 법, 통합 한도가 숨기는 것 — 카드결](https://card-gyeol.vercel.app/guide/monthly-cap.html): 10% 할인이 실제로는 2%가 되는 이유를 월 한도와 통합 한도로 풀고, 상품설명서에서 볼 곳을 짚었습니다.
+- [신용카드 안내 글 16편 — 카드결](https://card-gyeol.vercel.app/guide/): 첫 카드 고르기, 전월 실적, 연회비, 해외 수수료처럼 카드를 쓰면서 자주 막히는 문제를 숫자로 풀었습니다.
+- [LOCA LIKIT 2.0 vs WE:SH All (위시 올) 비교 — 카드결](https://card-gyeol.vercel.app/vs/loca-likit20-vs-wesh-all.html): 롯데카드 LOCA LIKIT 2.0과 KB국민카드 WE:SH All의 연회비, 실적, 소비액별 할인액을 나란히 비교했습니다.
+- [ZERO Edition3 (할인형) vs iD SIMPLE 비교 — 카드결](https://card-gyeol.vercel.app/vs/zero3-vs-id-simple.html): 현대카드 ZERO Edition3과 삼성카드 iD SIMPLE의 연회비, 실적, 소비액별 할인액을 나란히 비교했습니다.
+- [Mr.Life vs Discount Plan 비교 — 카드결](https://card-gyeol.vercel.app/vs/mrlife-vs-discount-plan.html): 신한카드 Mr.Life와 신한카드 Discount Plan의 연회비, 실적, 소비액별 할인액을 나란히 비교했습니다.
+- [iD SELECT ALL vs iD SELECT ON 비교 — 카드결](https://card-gyeol.vercel.app/vs/select-all-vs-select-on.html): 삼성카드 iD SELECT ALL과 삼성카드 iD SELECT ON의 연회비, 실적, 소비액별 할인액을 나란히 비교했습니다.
+- [청춘대로 톡톡 vs taptap O 비교 — 카드결](https://card-gyeol.vercel.app/vs/toktok-vs-taptapo.html): KB국민카드 청춘대로 톡톡과 삼성카드 taptap O의 연회비, 실적, 소비액별 할인액을 나란히 비교했습니다.
+- [iD GLOBAL vs 트래블로그 신용카드 비교 — 카드결](https://card-gyeol.vercel.app/vs/id-global-vs-travlog.html): 삼성카드 iD GLOBAL과 하나카드 트래블로그 신용카드의 연회비, 실적, 소비액별 할인액을 나란히 비교했습니다.
+- [카드 맞대결 6가지 — 카드결](https://card-gyeol.vercel.app/vs/): 둘 중 하나를 고민하는 카드끼리 연회비와 할인액, 맞는 사람을 비교했습니다.
+- [신한카드 Deep Dream 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/shinhan-deepdream/): 신한카드 Deep Dream: 무실적 적립. 연회비 8천원부터, 전월 실적 기본 할인은 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [신한카드 Deep Oil 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/shinhan-deepoil/): 신한카드 Deep Oil: 주유 10%. 연회비 1만원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [삼성카드 taptap O 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/samsung-taptapO/): 삼성카드 taptap O: 스타벅스 50%. 연회비 1만원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [신한카드 B.Big (삑) 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/shinhan-bbig/): 신한카드 B.Big (삑): 교통 하루 최대 600원. 연회비 1만원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [현대카드 ZERO Edition3 (할인형) 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/hyundai-zero3-discount/): 현대카드 ZERO Edition3 (할인형): 무실적 0.8%. 연회비 1만 5천원부터, 전월 실적 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [KB국민카드 청춘대로 톡톡 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/kb-cheongchun-toktok/): KB국민카드 청춘대로 톡톡: 스타벅스 50%. 연회비 1만원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [롯데카드 LOCA LIKIT 1.2 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/lotte-loca-likit12/): 롯데카드 LOCA LIKIT 1.2: 무실적 1.2%. 연회비 1만원부터, 전월 실적 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [우리카드 카드의정석 EVERY DISCOUNT 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/woori-every-discount/): 우리카드 카드의정석 EVERY DISCOUNT: 무실적 0.8%. 연회비 1만 2천원부터, 전월 실적 기본 할인은 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [삼성카드 iD GLOBAL 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/samsung-idglobal/): 삼성카드 iD GLOBAL: 해외 2%. 연회비 2만원부터, 전월 실적 기본 할인은 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [하나카드 트래블로그 신용카드 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/hana-travlog/): 하나카드 트래블로그 신용카드: 해외 3% 적립. 연회비 2만원부터, 전월 실적 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [현대카드 Z work Edition2 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/hyundai-zwork-edition2/): 현대카드 Z work Edition2: 출퇴근 10%. 연회비 2만원부터, 전월 실적 50만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [롯데카드 LOCA LIKIT 2.0 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/lotte-loca-likit20/): 롯데카드 LOCA LIKIT 2.0: 무실적 1.2%. 연회비 2만원부터, 전월 실적 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [KB국민카드 WE:SH All (위시 올) 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/kb-wesh-all/): KB국민카드 WE:SH All (위시 올): 무실적 1%. 연회비 1만 4천원부터, 전월 실적 기본 할인은 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [삼성카드 taptap DIGITAL 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/samsung-taptap-digital/): 삼성카드 taptap DIGITAL: 간편결제 5%. 연회비 7천원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [신한카드 Mr.Life 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/shinhan-mrlife/): 신한카드 Mr.Life: 공과금 10%. 연회비 1만 5천원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [우리카드 카드의정석Ⅱ (D4) 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/woori-cardui-jeongseok2/): 우리카드 카드의정석Ⅱ (D4): 커피 55%. 연회비 1만 2천원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [KB국민카드 Easy Pick (이지픽) 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/kb-easypick/): KB국민카드 Easy Pick (이지픽): 생활 5% 적립. 연회비 2만원부터, 전월 실적 50만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [신한카드 처음 (ANNIVERSE) 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/shinhan-cheoum/): 신한카드 처음 (ANNIVERSE): 구독 15~20% 적립. 연회비 1만 5천원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [현대카드 M 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/hyundai-m/): 현대카드 M: 1.5% 적립. 연회비 3만원부터, 전월 실적 50만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [BC카드 (바로카드) 바로 클리어 플러스 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/bc-baro-clear-plus/): BC카드 바로 클리어 플러스: 편의점·쇼핑 10%. 연회비 5천원부터, 전월 실적 15만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [삼성카드 iD SIMPLE 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/samsung-id-simple/): 삼성카드 iD SIMPLE: 무실적 0.7~1%. 연회비 7천원부터, 전월 실적 기본 할인은 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [NH농협카드 올바른 FLEX 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/nh-correct-flex/): NH농협카드 올바른 FLEX: 스타벅스 50%. 연회비 1만원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [KB국민카드 굿데이카드 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/kb-goodday/): KB국민카드 굿데이카드: 주유·통신 할인. 연회비 5천원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [신한카드 Discount Plan 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/shinhan-discount-plan/): 신한카드 Discount Plan: 시간대별 10%. 연회비 1만 5천원부터, 전월 실적 40만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [삼성카드 iD SELECT ALL 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/samsung-id-select-all/): 삼성카드 iD SELECT ALL: 고정비 10%·생활 7%. 연회비 2만원부터, 전월 실적 40만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [삼성카드 iD SELECT ON 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/samsung-id-select-on/): 삼성카드 iD SELECT ON: 주말 외식·쇼핑 10%. 연회비 2만원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [삼성카드 iD SELECT UP 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/samsung-id-select-up/): 삼성카드 iD SELECT UP: 의료 20%. 연회비 1만 8천원부터, 전월 실적 50만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [현대카드 ZERO Up 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/hyundai-zero-up/): 현대카드 ZERO Up: 무실적 0.8~1.6%. 연회비 3만원부터, 전월 실적 없음. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [삼성카드 다이소 삼성카드 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/samsung-daiso/): 삼성카드 다이소 삼성카드: 다이소 월 최대 4만원. 연회비 8천원부터, 전월 실적 30만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [IBK기업은행 hi 카드 연회비·혜택 정리 — 카드결](https://card-gyeol.vercel.app/card/ibk-hi/): IBK기업은행 hi 카드: 연회비 2천원. 연회비 2천원부터, 전월 실적 20만원. 혜택별 월 한도와 소비액별 예상 할인액, 피해야 할 사람까지 정리했습니다.
+- [20대 추천 신용카드 비교 12종 — 연회비·전월실적 | 카드결](https://card-gyeol.vercel.app/category/twenties/): 한 달 카드값이 30만~50만원이고 커피, 편의점, 구독, 온라인쇼핑 비중이 큰 사람을 생각하고 모았습니다. 12종의 연회비와 전월 실적, 예상 순이익을 비교했습니다.
+- [최신 출시 신용카드 비교 5종 — 연회비·전월실적 | 카드결](https://card-gyeol.vercel.app/category/new/): 2025년 이후에 나왔거나 크게 바뀐 카드입니다. 5종의 연회비와 전월 실적, 예상 순이익을 비교했습니다.
+- [무실적 신용카드 비교 10종 — 연회비·전월실적 | 카드결](https://card-gyeol.vercel.app/category/no-min/): 전월 실적을 채우지 않아도 기본 할인이나 적립을 받는 카드입니다. 10종의 연회비와 전월 실적, 예상 순이익을 비교했습니다.
+- [생활 밀착형 신용카드 비교 18종 — 연회비·전월실적 | 카드결](https://card-gyeol.vercel.app/category/lifestyle/): 편의점, 배달, 마트, 통신비, 구독처럼 매달 되풀이되는 소비를 할인하는 카드입니다. 18종의 연회비와 전월 실적, 예상 순이익을 비교했습니다.
+- [주유 특화 신용카드 비교 3종 — 연회비·전월실적 | 카드결](https://card-gyeol.vercel.app/category/fuel/): 주유 할인이 들어 있는 카드입니다. 3종의 연회비와 전월 실적, 예상 순이익을 비교했습니다.
+- [대중교통 신용카드 비교 3종 — 연회비·전월실적 | 카드결](https://card-gyeol.vercel.app/category/transit/): 버스와 지하철 할인이 중심인 카드입니다. 3종의 연회비와 전월 실적, 예상 순이익을 비교했습니다.
+- [해외겸용 신용카드 비교 12종 — 연회비·전월실적 | 카드결](https://card-gyeol.vercel.app/category/overseas/): 해외에서 쓸 수 있고 해외 결제 혜택이 있거나 국제 브랜드가 붙은 카드입니다. 12종의 연회비와 전월 실적, 예상 순이익을 비교했습니다.
+- [신한카드 6종 비교 — 카드결](https://card-gyeol.vercel.app/issuer/shinhan/): 카드결이 정리한 신한카드 6종의 연회비, 전월 실적, 대표 혜택과 고르는 기준입니다.
+- [삼성카드 8종 비교 — 카드결](https://card-gyeol.vercel.app/issuer/samsung/): 카드결이 정리한 삼성카드 8종의 연회비, 전월 실적, 대표 혜택과 고르는 기준입니다.
+- [현대카드 4종 비교 — 카드결](https://card-gyeol.vercel.app/issuer/hyundai/): 카드결이 정리한 현대카드 4종의 연회비, 전월 실적, 대표 혜택과 고르는 기준입니다.
+- [KB국민카드 4종 비교 — 카드결](https://card-gyeol.vercel.app/issuer/kb/): 카드결이 정리한 KB국민카드 4종의 연회비, 전월 실적, 대표 혜택과 고르는 기준입니다.
+- [카드사별 카드 모아보기 — 카드결](https://card-gyeol.vercel.app/issuer/): 카드사 10곳의 카드를 모아 보고 카드사마다 다른 특징을 비교합니다.
+- [카드별 실적 제외 항목 비교 — 카드결](https://card-gyeol.vercel.app/exclusions.html): 교통비, 공과금, 관리비, 할인받은 금액이 전월 실적에 들어가는지 카드별로 비교한 표입니다.
+- [해외 결제 총비용 비교 — 카드결](https://card-gyeol.vercel.app/overseas-cost.html): 해외에서 100만원을 결제할 때 수수료와 할인을 함께 계산해 실제로 남는 돈을 카드별로 비교했습니다.
+- [연회비 없는 체크카드 3종 — 카드결](https://card-gyeol.vercel.app/check-cards.html): 신용카드가 부담스러운 사람을 위해 연회비 없는 체크카드 3종의 조건과 혜택을 정리했습니다.
+- [신용카드 용어 풀이 30개 — 카드결](https://card-gyeol.vercel.app/glossary.html): 전월 실적, 통합 한도, 청구 할인처럼 카드 설명서에 자주 나오는 말을 한 줄로 풀었습니다.
+- [카드 정보 변경 기록 — 카드결](https://card-gyeol.vercel.app/changes.html): 카드 혜택과 발급 상태가 바뀔 때마다 무엇을 고쳤는지 날짜와 함께 남깁니다.
+- [평가 기준과 계산 방법 — 카드결](https://card-gyeol.vercel.app/method.html): 예상 할인액을 어떤 소비 비율로 어떻게 계산했는지, 정보의 신뢰 등급을 어떻게 매기는지 공개합니다.
+- [신용카드 발급 전 체크리스트 10가지 — 카드결](https://card-gyeol.vercel.app/checklist.html): 신용카드를 신청하기 전에 실적, 한도, 발급 상태, 행사 조건을 확인하는 체크리스트입니다.
+- [내 소비로 카드 찾기 — 카드결](https://card-gyeol.vercel.app/find.html): 질문 5개에 답하거나 한 달 소비를 넣으면 연회비를 빼고 가장 남는 카드를 계산해 드립니다.
+- [카드 비교 — 카드결](https://card-gyeol.vercel.app/compare.html): 신용카드를 최대 세 장까지 골라 연회비, 실적, 소비액별 순이익을 나란히 비교합니다.
+- [카드결 — 20대부터 직장인까지, 신용카드 혜택을 숫자로 비교합니다](https://card-gyeol.vercel.app/): 신용카드 30종의 연회비, 전월 실적, 월 한도를 숫자로 비교합니다. 내 소비를 넣으면 연회비를 빼고 가장 남는 카드를 계산해 드립니다.
+- [소개 — 카드결](https://card-gyeol.vercel.app/about.html): 카드결이 카드 정보를 확인하고 계산하는 방법, 운영 원칙을 소개합니다.
+- [문의 — 카드결](https://card-gyeol.vercel.app/contact.html): 카드 정보 오류 제보와 문의를 받는 메일 주소입니다.
+- [개인정보처리방침 — 카드결](https://card-gyeol.vercel.app/privacy.html): 카드결의 개인정보 처리, 쿠키와 광고, 기기에 저장되는 정보를 설명합니다.
+- [이용약관 — 카드결](https://card-gyeol.vercel.app/terms.html): 카드결이 제공하는 정보의 성격과 이용 조건입니다.

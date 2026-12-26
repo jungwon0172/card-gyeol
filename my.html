@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내 카드 — 카드결</title>
+<meta name="description" content="가진 카드의 실적을 확인하고 어디서 어떤 카드를 쓸지 알려 드립니다.">
+<meta name="naver-site-verification" content="c362f10dd5e676268b674b638fd51f48fec70ab8" />
+<meta name="google-adsense-account" content="ca-pub-2557338953436433">
+<meta name="robots" content="noindex,follow">
+<script>try{var d=document.documentElement,s=localStorage;d.dataset.theme=s.getItem('cardgyeol.theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');if(s.getItem('cardgyeol.big'))d.dataset.big=1}catch(e){}</script>
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=e5b18704">
+<link rel="stylesheet" href="assets/css/style.css?v=e5b18704">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14171F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="카드결">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="내 카드 — 카드결">
+<meta property="og:description" content="가진 카드의 실적을 확인하고 어디서 어떤 카드를 쓸지 알려 드립니다.">
+<meta property="og:url" content="https://card-gyeol.vercel.app/my.html">
+<meta property="og:image" content="https://card-gyeol.vercel.app/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://card-gyeol.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "내 카드", "item": "https://card-gyeol.vercel.app/my.html"}]}</script>
+</head>
+<body data-root="">
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header class="site"><div class="wrap bar"><a class="brand" href="index.html">카드결</a>
+<nav class="menu" aria-label="메뉴"><a href="index.html">카드 비교</a><a href="find.html">내 카드 찾기</a><a href="compare.html">비교함</a><a href="my.html" aria-current="page">내 카드</a><a href="guide/index.html">안내 글</a><a href="about.html">소개</a></nav>
+<div class="tools"><button type="button" id="bigBtn" aria-label="큰 글씨" aria-pressed="false">가<b>가</b></button><button type="button" id="themeBtn" aria-label="밝은 화면과 어두운 화면 바꾸기"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button></div></div></header>
+<main id="content" class="wrap">
+<nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a> › 내 카드</nav>
+<h1>내 카드</h1><p class="lead">카드 번호는 받지 않습니다. 모든 내용은 이 기기에만 저장됩니다.</p><div class="row"><select id="add" aria-label="추가할 카드"></select><button type="button" class="btn p" id="addBtn">추가</button></div><h2>이번 달 실적</h2><div id="wallet"></div><h2>어디서 어떤 카드를 쓸까</h2><div id="where"></div><h2>찜한 카드</h2><div id="saved"></div><h2>최근 본 카드</h2><div id="recent"></div><div class="row"><button type="button" class="btn" id="wipe">저장한 내용 모두 지우기</button></div>
+</main>
+<footer><div class="wrap"><nav class="fl" aria-label="사이트 정보"><a href="issuer/index.html">카드사별 카드</a><a href="vs/index.html">카드 맞대결</a><a href="check-cards.html">체크카드</a><a href="exclusions.html">실적 제외 비교</a><a href="overseas-cost.html">해외 결제 총비용</a><a href="checklist.html">발급 전 체크리스트</a><a href="glossary.html">용어 풀이</a><a href="changes.html">변경 기록</a><a href="method.html">평가 기준</a><a href="about.html">소개</a><a href="contact.html">문의</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a></nav>
+<p>카드결은 신용카드 상품을 광고·중개·판매하지 않는 정보성 사이트입니다. 조건은 수시로 바뀌니 신청 전에 카드사 공식 페이지에서 확인하세요. 마지막 확인 2026년 12월 26일</p></div></footer>
+<nav class="tabbar" aria-label="빠른 메뉴"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9H3z"/></svg>홈</a><a href="find.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>찾기</a><a href="compare.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg>비교</a><a href="my.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 10h18"/></svg>내 카드</a><a href="guide/index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></svg>안내</a></nav>
+<script src="assets/js/data.js?v=e5b18704" defer></script>
+<script src="assets/js/site.js?v=e5b18704" defer></script>
+<script src="assets/js/engine.js?v=e5b18704" defer></script><script src="assets/js/my.js?v=e5b18704" defer></script>
+</body>
+</html>
